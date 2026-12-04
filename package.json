@@ -28,7 +28,7 @@
   "keywords": [],
   "dependencies": {
     "dotenv": "18.0.10",
-    "fast-xml-parser": "5.12.0",
+    "fast-xml-parser": "5.12.1",
     "valibot": "1.5.0"
   }
 }
